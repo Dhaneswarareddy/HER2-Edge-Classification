@@ -1,0 +1,9 @@
+source_path,run,split,class,support,tp,fp,fn,tn,precision,recall,f1,specificity
+experiments_v2/09_resolution_e6_e7/runs/MobileNetV3Small__ce__hires1024/summary.json,MobileNetV3Small__ce__hires1024,val,0,36,34,2,2,689,0.9444444444444444,0.9444444444444444,0.9444444444444444,0.9971056439942113
+experiments_v2/09_resolution_e6_e7/runs/MobileNetV3Small__ce__hires1024/summary.json,MobileNetV3Small__ce__hires1024,val,1+,172,160,22,12,533,0.8791208791208791,0.9302325581395349,0.9039548022598871,0.9603603603603603
+experiments_v2/09_resolution_e6_e7/runs/MobileNetV3Small__ce__hires1024/summary.json,MobileNetV3Small__ce__hires1024,val,2+,321,305,6,16,400,0.9807073954983923,0.9501557632398754,0.9651898734177214,0.9852216748768473
+experiments_v2/09_resolution_e6_e7/runs/MobileNetV3Small__ce__hires1024/summary.json,MobileNetV3Small__ce__hires1024,val,3+,198,185,13,13,516,0.9343434343434344,0.9343434343434344,0.9343434343434344,0.9754253308128544
+experiments_v2/09_resolution_e6_e7/runs/MobileNetV3Small__ce__hires1024/summary.json,MobileNetV3Small__ce__hires1024,test,0,36,35,5,1,717,0.875,0.9722222222222222,0.9210526315789473,0.9930747922437673
+experiments_v2/09_resolution_e6_e7/runs/MobileNetV3Small__ce__hires1024/summary.json,MobileNetV3Small__ce__hires1024,test,1+,173,163,13,10,572,0.9261363636363636,0.9421965317919075,0.9340974212034383,0.9777777777777777
+experiments_v2/09_resolution_e6_e7/runs/MobileNetV3Small__ce__hires1024/summary.json,MobileNetV3Small__ce__hires1024,test,2+,323,307,3,16,432,0.9903225806451613,0.9504643962848297,0.9699842022116903,0.993103448275862
+experiments_v2/09_resolution_e6_e7/runs/MobileNetV3Small__ce__hires1024/summary.json,MobileNetV3Small__ce__hires1024,test,3+,226,224,8,2,524,0.9655172413793104,0.9911504424778761,0.9781659388646289,0.9849624060150376
